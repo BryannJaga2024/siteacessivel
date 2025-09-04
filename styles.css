@@ -1,0 +1,104 @@
+/* ====== ESTILO GERAL ====== */
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+  line-height: 1.6;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: linear-gradient(90deg, #003366, #00509e);
+}
+.nav-img {
+  max-height: 70px;
+}
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ====== SEÇÃO INÍCIO ====== */
+.inicio-fundo {
+  background: url("img/hospital-bg.jpg") no-repeat center center/cover;
+  min-height: 70vh;
+  border-radius: 180px;
+  padding: 100px;
+  color: #0056b3;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+.botao-inicio {
+  background-color: #007bff;
+  border: none;
+  transition: all 0.3s ease;
+}
+.botao-inicio:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* ====== SEÇÃO SOBRE ====== */
+#sobre h2 {
+  color: #003366;
+  font-weight: 700;
+}
+#sobre p {
+  text-align: justify;
+}
+
+/* ====== ÁREAS DE ATUAÇÃO ====== */
+#atuacao h2 {
+  color: #00509e;
+  font-weight: 700;
+}
+#atuacao i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+#atuacao i:hover {
+  transform: scale(1.2);
+  color: #ffc107;
+}
+
+/* ====== GALERIA ====== */
+.fundo-galeria {
+  background-color: #e9ecef;
+  border-radius: 20px;
+}
+.fundo-galeria img {
+  transition: transform 0.3s ease;
+}
+.fundo-galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ====== FORMULÁRIO ====== */
+.formulario {
+  background-color: #ffffff;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.tamanho-botao {
+  background-color: #007bff;
+  border: none;
+}
+.tamanho-botao:hover {
+  background-color: #0056b3;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  font-size: 0.9rem;
+}
+footer i {
+  font-size: 1.5rem;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+footer i:hover {
+  color: #ffc107;
+}
